@@ -12,39 +12,37 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Syifa =====
-[1]Syifa       |15:33:36 | 13-12-2026| login OK @vsyiifaa | score=4570 rank=1017
-[1]Syifa       |15:33:36 | 13-12-2026| serverTime=2026-12-13T15:33:35.000Z local=2026-12-13T15:33:36.325Z
+[1]Syifa       |16:54:34 | 14-12-2026| login OK @vsyiifaa | score=4600 rank=1013
+[1]Syifa       |16:54:34 | 14-12-2026| serverTime=2026-12-14T16:54:34.000Z local=2026-12-14T16:54:34.895Z
 --> [1]Syifa menjalankan: Claim Daily
-[1]Syifa       |15:33:37 | 13-12-2026| daily: OK +10 poin score=4580
---> [1]Syifa menjalankan: Auto All Tasks (3 pending)
-[1]Syifa       |15:33:38 | 13-12-2026| [1/3] 4b07eae3 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4b07eae3-6a7c-4371-9ba8-144c1edee214","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213212755644299 | proof=https://x.com/vsyiifaa/status/2132136574645218792
-[1]Syifa       |15:33:38 | 13-12-2026| delay 10s...
-[1]Syifa       |15:33:49 | 13-12-2026| [2/3] f51d1046 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/vsyiifaa/status/2132136553680459298
-[1]Syifa       |15:33:49 | 13-12-2026| delay 10s...
-[1]Syifa       |15:34:00 | 13-12-2026| [3/3] 77d2c049 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4b07eae3-6a7c-4371-9ba8-144c1edee214","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213212755644299 | proof=https://x.com/vsyiifaa/status/2132136479028055141
-[1]Syifa       |15:34:00 | 13-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Syifa       |15:34:01 | 13-12-2026| [1/1] 4b07eae3 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4b07eae3-6a7c-4371-9ba8-144c1edee214","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2132127556442996 | proof=https://x.com/vsyiifaa/status/2132136399845317082
+[1]Syifa       |16:54:36 | 14-12-2026| daily: OK +10 poin score=4610
+--> [1]Syifa menjalankan: Auto All Tasks (2 pending)
+[1]Syifa       |16:54:37 | 14-12-2026| [1/2] 11922c1c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11922c1c-81f9-45ad-ac26-bd006bdf534d","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213250157634665 | proof=https://x.com/vsyiifaa/status/2132519175022190829
+[1]Syifa       |16:54:37 | 14-12-2026| delay 10s...
+[1]Syifa       |16:54:49 | 14-12-2026| [2/2] 03cfc20b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11922c1c-81f9-45ad-ac26-bd006bdf534d","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213250157634665 | proof=https://x.com/vsyiifaa/status/2132519109802745125
+[1]Syifa       |16:54:49 | 14-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Syifa       |16:54:49 | 14-12-2026| [1/1] 11922c1c (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11922c1c-81f9-45ad-ac26-bd006bdf534d","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2132501576346657 | proof=https://x.com/vsyiifaa/status/2132519132737022063
 --> [1]Syifa menjalankan: Watch Anime
-[1]Syifa       |15:34:01 | 13-12-2026| watch: semua video sudah completed
+[1]Syifa       |16:54:50 | 14-12-2026| watch: semua video sudah completed
 --> [1]Syifa menjalankan: Read Article
-[1]Syifa       |15:34:03 | 13-12-2026| news: 38/38 artikel selesai dibaca
-[1]Syifa       |15:34:03 | 13-12-2026| mint eligibility: {"userId":"1617532210218926082","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@vsyifa","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nul
-[1]Syifa       |15:34:03 | 13-12-2026| news: semua artikel sudah dibaca
+[1]Syifa       |16:54:51 | 14-12-2026| news: 38/38 artikel selesai dibaca
+[1]Syifa       |16:54:51 | 14-12-2026| mint eligibility: {"userId":"1617532210218926082","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@vsyifa","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nul
+[1]Syifa       |16:54:51 | 14-12-2026| news: semua artikel sudah dibaca
 --> [1]Syifa menjalankan: Quiz Anime
 --> [1]Syifa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Syifa       |15:34:04 | 13-12-2026| music: kedua misi sudah tercapai, stop
-[1]Syifa       |15:34:05 | 13-12-2026| mission music-listens-10: sudah diklaim
-[1]Syifa       |15:34:05 | 13-12-2026| mission music-minutes-30: sudah diklaim
-[1]Syifa       |15:34:05 | 13-12-2026| mission anime-completed-3: sudah diklaim
+[1]Syifa       |16:54:52 | 14-12-2026| music: kedua misi sudah tercapai, stop
+[1]Syifa       |16:54:53 | 14-12-2026| mission music-listens-10: sudah diklaim
+[1]Syifa       |16:54:53 | 14-12-2026| mission music-minutes-30: sudah diklaim
+[1]Syifa       |16:54:53 | 14-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Syifa menjalankan: Claim Missions
-[1]Syifa       |15:34:05 | 13-12-2026| mission music-listens-10: sudah diklaim
-[1]Syifa       |15:34:05 | 13-12-2026| mission music-minutes-30: sudah diklaim
-[1]Syifa       |15:34:05 | 13-12-2026| mission anime-completed-3: sudah diklaim
+[1]Syifa       |16:54:53 | 14-12-2026| mission music-listens-10: sudah diklaim
+[1]Syifa       |16:54:53 | 14-12-2026| mission music-minutes-30: sudah diklaim
+[1]Syifa       |16:54:53 | 14-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Syifa menjalankan: Check Eligibility
 
 --- eligibility [1]Syifa ---
-  @vsyiifaa | score=4570 rank=1017
-  tasks    [##########----------] 3/6
+  @vsyiifaa | score=4600 rank=1013
+  tasks    [##########----------] 2/4
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +53,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Syifa menjalankan: Read Manga
-[1]Syifa       |15:34:05 | 13-12-2026| manga: 0/13 chapter belum completed
+[1]Syifa       |16:54:55 | 14-12-2026| manga: 0/13 chapter belum completed
 --> [1]Syifa menjalankan: Get Gift
-[1]Syifa       |15:34:07 | 13-12-2026| gift: 3/12 belum diterima
-[1]Syifa       |15:34:07 | 13-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Syifa       |15:34:10 | 13-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Syifa       |15:34:12 | 13-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Syifa       |16:54:56 | 14-12-2026| gift: 3/12 belum diterima
+[1]Syifa       |16:54:56 | 14-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Syifa       |16:54:59 | 14-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Syifa       |16:55:01 | 14-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Syifa menjalankan: Setup Profile
-[1]Syifa       |15:34:14 | 13-12-2026| profile: bio="https://x.com/vsyiifaa" fav=mony rewardAt=1791681826
-[1]Syifa       |15:34:14 | 13-12-2026| profile: bonus sudah diklaim, skip
+[1]Syifa       |16:55:03 | 14-12-2026| profile: bio="https://x.com/vsyiifaa" fav=mony rewardAt=1791681826
+[1]Syifa       |16:55:03 | 14-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Syifa menjalankan: Bind Wallet
-[1]Syifa       |15:34:15 | 13-12-2026| wallet: sudah terikat BikHXNCrz8... (solana)
+[1]Syifa       |16:55:04 | 14-12-2026| wallet: sudah terikat BikHXNCrz8... (solana)
 
 == RINGKASAN ==
-- Syifa: daily=claimed | tasks OK 3/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Syifa: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
